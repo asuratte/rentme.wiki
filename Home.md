@@ -11,7 +11,9 @@ Amber Suratte: as00193@my.westga.edu
 Mike Bastarache: mb00147@my.westga.edu  
 
 ## Project Links
-
-### Backlog
-### GUI Mockups
-### EERD
+### Backlog  
+[placeholder]
+### GUI Mockups  
+[placeholder]
+### EERD  
+[placeholder]
