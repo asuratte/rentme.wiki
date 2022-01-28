@@ -1,0 +1,15 @@
+# RentMe
+
+## Project Purpose
+This project aims to apply and demonstrate knowledge gained in DB1 and DB2 by designing and implementing a database-driven application for RentMe, a fictional furniture rental store. Skills that will be applied include database design and implementation, interacting with a DBMS in C#, specifying queries in SQL DDL and DML, and using stored procedures.
+
+## Group Information
+Group Number: G1
+
+Amber Suratte  
+
+as00193@my.westga.edu  
+  
+Mike Bastarache  
+
+mb00147@my.westga.edu
