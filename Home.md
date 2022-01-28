@@ -6,13 +6,9 @@ This project aims to apply and demonstrate knowledge gained in DB1 and DB2 by de
 ## Group Information
 Group Number: G1
 
-Amber Suratte  
-
-as00193@my.westga.edu  
+Amber Suratte: as00193@my.westga.edu  
   
-Mike Bastarache  
-
-mb00147@my.westga.edu  
+Mike Bastarache: mb00147@my.westga.edu  
 
 ## Project Links
 
