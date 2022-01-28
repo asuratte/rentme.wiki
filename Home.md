@@ -12,4 +12,10 @@ as00193@my.westga.edu
   
 Mike Bastarache  
 
-mb00147@my.westga.edu
+mb00147@my.westga.edu  
+
+## Project Links
+
+### Backlog
+### GUI Mockups
+### EERD
