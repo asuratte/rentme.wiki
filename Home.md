@@ -1,7 +1,7 @@
 # RentMe
 
 ## Project Purpose
-This project aims to apply and demonstrate knowledge gained in DB1 and DB2 by designing and implementing a database-driven application for RentMe, a fictional furniture rental store. The application will allow employees to manage store inventory, process furniture rentals and returns, and generate reports. Skills that will be applied include database design and implementation, interacting with a DBMS in C#, specifying queries in SQL DDL and DML, and using stored procedures.
+This project aims to apply and demonstrate knowledge gained in DB1 and DB2 by designing and implementing a database-driven application for RentMe, a fictional furniture rental store. The application will allow employees to process furniture rentals and returns, register and update members, and generate reports. Skills that will be applied include database design and implementation, interacting with a DBMS in C#, specifying queries in SQL DDL and DML, and using stored procedures.
 
 ## Group Information
 Group Number: G1
