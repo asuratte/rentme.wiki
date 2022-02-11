@@ -14,6 +14,6 @@ Mike Bastarache: mb00147@my.westga.edu
 
 [Product Backlog](https://drive.google.com/file/d/1VtMofwJpDgMye9HoQJYNDOIsIh-kjv_A/view?usp=sharing)
 
-[GUI Mockups placeholder]
+[GUI Mockups](https://drive.google.com/file/d/1qUNzOVOMsWt2rghWQFQypGZJjIASwY_F/view?usp=sharing)
 
 [EERD placeholder]
