@@ -16,4 +16,4 @@ Mike Bastarache: mb00147@my.westga.edu
 
 [GUI Mockups](https://drive.google.com/file/d/1qUNzOVOMsWt2rghWQFQypGZJjIASwY_F/view?usp=sharing)
 
-[EERD placeholder]
+[EERD](https://drive.google.com/file/d/1ZbVgpL89Mfh0WZSEIruDe1izg0wwdaiM/view?usp=sharing)
